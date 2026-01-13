@@ -1,0 +1,9 @@
+include README.md
+include LICENSE
+include requirements.txt
+include pyproject.toml
+recursive-include miko_voicekit *.py
+recursive-include docs *.md
+recursive-include examples *.py
+include assets/*.jpg
+include assets/*.png
